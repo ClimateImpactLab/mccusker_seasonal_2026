@@ -21,14 +21,14 @@ from scipy import stats
 class ImpactConfig:  # Class for impact computation
     version: str
     baseline_period: slice
-    polygons_path: str = None  # path to polygons parquet file
-    socioeconomics_path: str = None  # path to socioeconomics zarr store
-    regions_path: str = None  # segment weights
+    polygons_path: str | None = None    # path to polygons parquet file
+    socioeconomics_path: str | None = None  # path to socioeconomics zarr store
+    regions_path: str | None = None
     socioeconomics: object = None  # xr.Dataset; loaded in __post_init__ if None
     polygons: object = None  # geopandas.GeoDataFrame; loaded in __post_init__ if None
-    dims: list = None  # Dims preserved for uncertainty
-    months: list = None  # Forecast Months (6-months) #### todo get rid of defaults
-    hotonly: str = "net"  # "hotonly", "coldonly", or "net"
+    dims: list | None = None    # Dims preserved for uncertainty
+    months: list | None = None  # Forecast Months (6-months) #### todo get rid of defaults
+    hotonly: str = "hotonly"  # "hotonly", "coldonly", or "net"
     rate: bool = False  # "False" = Total Deaths, "True" = Mortality Rate
     age_weight: bool = True  # Age-cohort weighting
     cohort: str = "age65plus"

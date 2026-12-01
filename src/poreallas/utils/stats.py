@@ -2,7 +2,7 @@ import numpy as np
 import xarray as xr
 from scipy import stats
 
-from utils.analysis_utils import crossed_ttest, land_only
+from poreallas.utils.analysis import crossed_ttest, land_only
 
 
 def compute_agreement_mask(anom, threshold=0.8, member_dim="number"):
@@ -12,7 +12,7 @@ def compute_agreement_mask(anom, threshold=0.8, member_dim="number"):
 
 
 def ttest_mask(anom, alpha=0.05, member_dim="number"):
-    # One-sample t-test: is the ensemble mean significantly different from zero
+    # One-sample t-test: is the ensemble mean significantly different from zero?
     n = anom.sizes[member_dim]
     mean = anom.mean(member_dim)
     std = anom.std(member_dim, ddof=1)

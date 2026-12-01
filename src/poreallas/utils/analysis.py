@@ -4,7 +4,6 @@
 
 import gc
 from dataclasses import dataclass
-from dataclasses import field
 from functools import cache
 
 import cil_regionalization as cilreg
@@ -22,7 +21,7 @@ from scipy import stats
 class ImpactConfig:  # Class for impact computation
     version: str
     baseline_period: slice
-    polygons_path: str | None = None    # path to polygons parquet file
+    polygons_path: str | None = None  # path to polygons parquet file
     socioeconomics_path: str | None = None  # path to socioeconomics zarr store
     regions_path: str | None = None
     socioeconomics: object = None  # xr.Dataset; loaded in __post_init__ if None

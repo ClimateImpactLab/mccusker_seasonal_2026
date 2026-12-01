@@ -146,7 +146,7 @@ def round_bounds(bounds, step):
     return np.round(bounds * 2 / step) * step / 2
 
 
-def get_ticks(bounds, step=None, max_ticks=10, symmetric=False):
+def get_ticks(bounds, step, max_ticks=10, symmetric=False):
     if symmetric:
         absmax = bounds.max()
         half = step * np.arange(0, int(np.floor(absmax / step)) + 1)
@@ -173,14 +173,15 @@ def make_cmap(bounds, cm="bwr"):
     return cmap, norm, sm
 
 
-def build_colormap(gdf=None, col=None, cm="bwr", vmin=None, vmax=None, n_colors=None):
+def build_colormap(gdf, col, cm="bwr", vmin=None, vmax=None, n_colors=None):
     # Build discrete colormap, branching on diverging vs sequential
     base_name = cm.removesuffix("_r")
 
     if base_name in DIVERGING_CMAPS:
         # Symmetric around zero, with a white center band
-        if vmin is not None or vmax is not None:
-            absmax = max(abs(vmin), abs(vmax))
+        limits = [abs(v) for v in (vmin, vmax) if v is not None]
+        if limits:
+            absmax = max(limits)
         else:
             absmax = math.ceil(gdf[col].abs().quantile(0.95))
 
@@ -283,7 +284,7 @@ def plot_single(
         cb.set_ticklabels([f"{t:.{decimals}f}" for t in ticks])
         for label in cb.ax.get_xticklabels():
             label.set_rotation(45)
-            label.set_ha("right")
+            label.set_horizontalalignment("right")
 
     if annotation:
         add_stats_annotation(annotation, ax)

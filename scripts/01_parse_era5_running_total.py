@@ -14,6 +14,7 @@ TARGET_REGRID_URI = "../data/raw/s51_hcm.nc"  # Any 1 degree ECMWF forecast data
 UID = str(uuid.uuid4())
 START_TIME = datetime.datetime.now(datetime.UTC).isoformat()
 
+
 def open_regrid_target(uri: str) -> xr.Dataset:
     """Open/clean a dataset to use as a regridding target"""
     # Using the S51 seasonal monthly seasonal hindcast ensemble mean from copernicus as the target grid for our regrid...
@@ -47,6 +48,7 @@ def standardize_latlon(ds: xr.Dataset) -> xr.Dataset:
     _ds = _ds.rename({"latitude": "lat", "longitude": "lon"})
 
     return _ds
+
 
 regrid_target = open_regrid_target(TARGET_REGRID_URI)
 

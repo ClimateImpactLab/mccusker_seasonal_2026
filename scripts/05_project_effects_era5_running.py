@@ -34,6 +34,7 @@ REGIONS_URI = os.environ["POREALLAS_REGIONS_URI"]
 # Output
 EFFECTS_URI = os.environ["POREALLAS_EFFECTS_RT_URI"]  # NEW Running Total Effects URI
 
+
 def trim_ragged_months(
     ds: xr.Dataset, *, required_proportion: float = 0.9, datetime_dim="time"
 ) -> xr.Dataset:
@@ -81,6 +82,7 @@ def read_regions(uri: str) -> isku.GridWeightingRegions:
     # # TODO: send bug upstream?
     regions = isku.GridWeightingRegions(_region_weights)  # ty: ignore[invalid-argument-type]
     return regions
+
 
 # Read Data
 reanalysis = xr.open_dataset(

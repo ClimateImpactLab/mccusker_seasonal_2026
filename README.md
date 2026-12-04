@@ -1,7 +1,7 @@
 # mccusker_seasonal_2026
 
 [![Test Python Package](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/actions/workflows/python-test.yaml/badge.svg)](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/actions/workflows/python-test.yaml)
-[![codecov](https://codecov.io/gh/ClimateImpactLab/mccusker_seasonal_2026/graph/badge.svg?token=3VL5VTWGNV)](https://codecov.io/gh/ClimateImpactLab/mccusker_seasonal_2026)
+
 
 Replication code for **"Seasonal early warning of heat-related mortality: the 2026-2027 Super El Niño"**
 _Kelly E. McCusker, Emily J. Zuetell, Steven B. Malevich, Tamma Carleton, Robert E. Kopp and Michael Greenstone_ (Submitted)
@@ -11,7 +11,7 @@ _Kelly E. McCusker, Emily J. Zuetell, Steven B. Malevich, Tamma Carleton, Robert
 ## Overview
 This repo is a snapshot and expansion of [poreallas](https://github.com/ClimateImpactLab/poreallas), branched off at [0.9.0](https://github.com/ClimateImpactLab/poreallas/releases/tag/v0.9.0) and modified for an October 2026 forecast. It contains replication code for a mortality rate projection using seasonal forecast ensembles and recent reanalysis, and figures and stats used in the paper. The mortality projection is based on Carleton et al 2022 (https://doi.org/10.3386/w27599).
 
-Analysis for this paper can be thought of as occurring in the following steps: 
+Analysis for this paper occurs in the following steps: 
 - data download
 - data parsing (cleaning/regridding/harmonization)
 - bias adjustment
@@ -97,7 +97,7 @@ Each workflow follows the same four sub-steps:
  
 | Sub-step | File | Description |
 |----------|------|-------------|
-| Download | `scripts/00-download_forecast.py` | Download the current seasonal forecast from [source] |
+| Download | `scripts/00-download_forecast.py` | Download the current seasonal forecast from CDS |
 | Download | `scripts/00-download_s51_hcm.py` | Download SEAS5 hindcast data for the current month (October) with 6-month lead time from CDS |
 | Parse | `scripts/01-parse_era5.py` | Parse ERA5 baseline data |
 | Parse | `scripts/01-parse_forecast.py` | Parse forecast data |
@@ -196,7 +196,7 @@ Turn the projection outputs from Step 1 (6-month forecast and running totals) in
 | `POREALLAS_EFFECTS_URI` | Projected mortality effects, 6-month forecast | 1A (`scripts/05-project_effects.py`) |
 | `POREALLAS_EFFECTS_RT_URI` | Projected mortality effects, running total | 1B (`scripts/05_project_effects_era5_running.py`) |
 | `POREALLAS_REGIONS_POLYGONS_URI` | Region polygons for mapping | External input |
-| `POREALLAS_SOCIOECONOMICS_URI` | GDP per capita by region | External input |
+| `POREALLAS_SOCIOECONOMICS_URI` | GDP per capita by region | External input from [socioeconomics GitHub repo](https://github.com/ClimateImpactLab/socioeconomics/releases/tag/v1.0.0) |
 
 
 ## Support

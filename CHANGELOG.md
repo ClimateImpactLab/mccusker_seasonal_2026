@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Add recent "running totals" mortality projections based on 2026 ERA5. ([@ezuetell](https://github.com/ezuetell), [PR#5](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/pull/5))
+- Add recent "running totals" mortality projections based on 2026 ERA5. ([@ezuetell](https://github.com/ezuetell), [PR#5](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/pull/5), [PR#14](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/pull/14))
 
 - Add notebooks for paper analysis, figures, post-analysis processing. ([@ezuetell](https://github.com/ezuetell), [@kemccusker](https://github.com/kemccusker), [PR#1](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/pull/1), [PR#2](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/pull/2) [PR#4](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/pull/4), [PR#6](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/pull/6), [PR#10](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/pull/10), [PR#12](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/pull/12))
 

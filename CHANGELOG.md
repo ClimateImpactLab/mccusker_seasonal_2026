@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Add recent "running totals" mortality projections based on 2026 ERA5. ([@ezuetell](https://github.com/ezuetell), [PR#5](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/pull/5))
+
+- Add notebooks for paper analysis, figures, post-analysis processing. ([@ezuetell](https://github.com/ezuetell), [@kemccusker](https://github.com/kemccusker), [PR#1](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/pull/1), [PR#2](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/pull/2) [PR#4](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/pull/4), [PR#6](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/pull/6), [PR#10](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/pull/10), [PR#12](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/pull/12))
+
+### Changed
+
+- Fork this repo off from https://github.com/ClimateImpactLab/poreallas to focus exclusively on analysis for peer-reviewed publication.
+
+- Migrate select notebook-based analysis to Python scripts. ([@ezuetell](https://github.com/ezuetell), [PR#9](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/pull/9))
+
+- Significant documentation rewrite, update. ([@ezuetell](https://github.com/ezuetell), [@kemccusker](https://github.com/kemccusker), [PR#8](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/pull/8), [PR#11](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/pull/11))
+
+### Fixed
+
+- Package the notebook utils/ modules to fix fickle import paths. ([@ezuetell](https://github.com/ezuetell), [PR#7](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/pull/7))
+
 ## [0.8.0] - 2026-10-27
 
 ### Changed
@@ -105,14 +123,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial running prototype.
 
-[Unreleased]: https://github.com/climateimpactlab/poreallas/compare/v0.8.0...HEAD
-[0.8.0]: https://github.com/climateimpactlab/poreallas/compare/v0.7.0...v0.8.0
-[0.7.0]: https://github.com/climateimpactlab/poreallas/compare/v0.6.0...v0.7.0
-[0.6.0]: https://github.com/climateimpactlab/poreallas/compare/v0.5.2...v0.6.0
-[0.5.2]: https://github.com/climateimpactlab/poreallas/compare/v0.5.1...v0.5.2
-[0.5.1]: https://github.com/climateimpactlab/poreallas/compare/v0.5.0...v0.5.1
-[0.5.0]: https://github.com/climateimpactlab/poreallas/compare/v0.4.0...v0.5.0
-[0.4.0]: https://github.com/climateimpactlab/poreallas/compare/v0.3.0...v0.4.0
-[0.3.0]: https://github.com/climateimpactlab/poreallas/compare/v0.2.0...v0.3.0
-[0.2.0]: https://github.com/climateimpactlab/poreallas/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/climateimpactlab/poreallas/releases/tag/v0.1.0
+[Unreleased]: https://github.com/climateimpactlab/mccusker_seasonal_2026/compare/v0.8.0...HEAD
+[0.8.0]: https://github.com/climateimpactlab/mccusker_seasonal_2026/compare/v0.7.0...v0.8.0
+[0.7.0]: https://github.com/climateimpactlab/mccusker_seasonal_2026/compare/v0.6.0...v0.7.0
+[0.6.0]: https://github.com/climateimpactlab/mccusker_seasonal_2026/compare/v0.5.2...v0.6.0
+[0.5.2]: https://github.com/climateimpactlab/mccusker_seasonal_2026/compare/v0.5.1...v0.5.2
+[0.5.1]: https://github.com/climateimpactlab/mccusker_seasonal_2026/compare/v0.5.0...v0.5.1
+[0.5.0]: https://github.com/climateimpactlab/mccusker_seasonal_2026/compare/v0.4.0...v0.5.0
+[0.4.0]: https://github.com/climateimpactlab/mccusker_seasonal_2026/compare/v0.3.0...v0.4.0
+[0.3.0]: https://github.com/climateimpactlab/mccusker_seasonal_2026/compare/v0.2.0...v0.3.0
+[0.2.0]: https://github.com/climateimpactlab/mccusker_seasonal_2026/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/climateimpactlab/mccusker_seasonal_2026/releases/tag/v0.1.0

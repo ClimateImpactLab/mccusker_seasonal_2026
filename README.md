@@ -56,6 +56,7 @@ These are used to define the input/output paths when running the steps in `scrip
  
 Each of these variables can point to data in cloud storage (`gs://this-is-an-example-gcs-bucket/with-data.zarr`) or local storage (`.data/raw/example.zarr`).
 
+Note: data for `POREALLAS_REGIONS_URI` comes from [cil_regionalization](https://github.com/ClimateImpactLab/cil_regionalization/tree/v0.6.0/examples/s51) and for `POREALLAS_SOCIOECONOMICS_URI` comes from [socioeconomics](https://github.com/ClimateImpactLab/socioeconomics/releases/tag/v1.0.0) GitHub repos.
 
 ### Data access
 

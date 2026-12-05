@@ -15,7 +15,7 @@ Fork/clone this repository.
 
 You will need to have [uv](https://docs.astral.sh/uv/) installed and configured on your system to replicate this environment for analysis and development.
 
-The core projection code resides in `scripts/` and . Run each set in numbered order from the root of this repository. For example `uv run scripts/05-project_effects.py`.
+The core projection code resides in `scripts/`. Run each set in numbered order from the root of this repository. For example `uv run scripts/05-project_effects.py`.
 
 Especially difficult and resource-intense scripts, such as downloading and parsing input data, may require significantly more effort to run. We've added comments within the scripts to note these challenges.
 

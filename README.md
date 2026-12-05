@@ -1,5 +1,6 @@
 # mccusker_seasonal_2026
 
+[![DOI](https://zenodo.org/badge/github/1436317883.svg)](https://doi.org/10.5281/zenodo.24850768)
 [![Test Python Package](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/actions/workflows/python-test.yaml/badge.svg)](https://github.com/ClimateImpactLab/mccusker_seasonal_2026/actions/workflows/python-test.yaml)
 
 

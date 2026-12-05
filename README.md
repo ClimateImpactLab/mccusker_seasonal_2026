@@ -7,7 +7,6 @@ Replication code for **"Seasonal early warning of heat-related mortality: the 20
 _Kelly E. McCusker, Emily J. Zuetell, Steven B. Malevich, Tamma Carleton, Robert E. Kopp and Michael Greenstone_ (Submitted)
 
 
-This repo is a snapshot and expansion of [poreallas](https://github.com/ClimateImpactLab/poreallas), branched off at [0.9.0](https://github.com/ClimateImpactLab/poreallas/releases/tag/v0.9.0) and modified for an October 2026 forecast. It contains replication code for a mortality rate projection using seasonal forecast ensembles and recent reanalysis, and figures and stats used in this paper. The mortality projection is based on Carleton et al 2022 (https://doi.org/10.3386/w27599).
 
 
 ## Running
@@ -16,7 +15,11 @@ Fork/clone this repository.
 
 You will need to have [uv](https://docs.astral.sh/uv/) installed and configured on your system to replicate this environment for analysis and development.
 
-The core projection code resides in `scripts` and post-processing and figure generation code is in `notebooks`. Run each set in numbered order. 
+The core projection code resides in `scripts/` and . Run each set in numbered order from the root of this repository. For example `uv run scripts/05-project_effects.py`.
+
+Especially difficult and resource-intense scripts, such as downloading and parsing input data, may require significantly more effort to run. We've added comments within the scripts to note these challenges.
+
+Post-processing and figure generation code is in `analysis/` and `paper_plotting/`. We recommend running these notebooks with a local jupyterlab instance run through `uv`. For example `uv run --with jupyter jupyter la`.
 
 Projections generally follow these steps: 
 - data download
@@ -52,7 +55,7 @@ The current configurations are:
 | `POREALLAS_PARSED_FORECAST_RT_URI` | URI to the Zarr Store of parsed 2026 ERA5 used for the running total. |
 | `DATA_DIR` | Directory where the post-processing notebooks write and read intermediate data for figures. |
  
-These are used to define the input/output paths when running the steps in `scripts/` for downloads, parsing/cleaning, bias adjustment, and projecting.
+These are used to define the input/output paths when running the steps in `scripts/` for downloads, parsing/cleaning, bias adjustment, and projecting. They are also used for later analysis and post-processing in `analysis/` and `paper_plotting/`.
  
 Each of these variables can point to data in cloud storage (`gs://this-is-an-example-gcs-bucket/with-data.zarr`) or local storage (`.data/raw/example.zarr`).
 

@@ -19,7 +19,7 @@ The core projection code resides in `scripts/`. Run each set in numbered order f
 
 Especially difficult and resource-intense scripts, such as downloading and parsing input data, may require significantly more effort to run. We've added comments within the scripts to note these challenges.
 
-Post-processing and figure generation code is in `analysis/` and `paper_plotting/`. We recommend running these notebooks with a local jupyterlab instance run through `uv`. For example `uv run --with jupyter jupyter la`.
+Post-processing and figure generation code is in `analysis/` and `paper_plotting/`. We recommend running these notebooks with a local jupyterlab instance run through `uv`. For example `uv run --with jupyter jupyter lab`.
 
 Projections generally follow these steps: 
 - data download
